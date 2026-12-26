@@ -21,20 +21,22 @@ const plans = [
   {id:'elite',name:'LS Elite Full Service',category:'Integral',price:'314.99',description:'El combo más completo de LS MOTORS: motor, frenos, fluidos y limpieza del sistema catalítico.',services:[...commonServices,...engineServices,...fluidServices,'Limpieza y descarbonización catalítica']}
 ];
 const products = [
+  {name:'Aceite Ravenol',image:'ravenol-oficial.webp',featured:true,description:'Ahora trabajamos con Ravenol. Consulta el lubricante y la especificación para tu vehículo.'},
   {name:'Aceite Mannol',image:'aceite_mannol.png',description:'Lubricantes para el mantenimiento del motor. Consulta la especificación para tu auto.'},
-  {name:'Aceite Wolver',image:'aceite_wolver.png',description:'Opciones de lubricación para diferentes aplicaciones y necesidades de mantenimiento.'},
-  {name:'Aceite Liqui Moly',image:'aceite_liquimoly.png',description:'Lubricantes para el cuidado del motor. Te orientamos sobre su aplicación.'},
+  {name:'Aceite Wolver',image:'wolver-oficial.jpg',description:'Opciones de lubricación para diferentes aplicaciones y necesidades de mantenimiento.'},
+  {name:'Aceite Liqui Moly',image:'liquimoly-oficial.png',description:'Lubricantes para el cuidado del motor. Te orientamos sobre su aplicación.'},
   {name:'Filtros de aceite y aire',image:'filtros_alto_rendimiento.jpg',description:'Filtros para el mantenimiento. Consulta disponibilidad según marca y modelo.'},
   {name:'Aditivos',image:'aditivos.png',description:'Consulta los tratamientos disponibles para el mantenimiento de tu vehículo.'},
   {name:'Refrigerantes',image:'refrigerantes.png',description:'Fluidos para el sistema de refrigeración. Verifica la compatibilidad con un asesor.'},
   {name:'Componentes de freno',image:'pastillas_discos_freno.png',description:'Pastillas, zapatas y discos. Consulta la referencia que necesita tu auto.'},
   {name:'Limpiaparabrisas',image:'limpiaparabrisas.jpg',description:'Plumillas y opciones de recambio para cuidar la visibilidad al conducir.'},
   {name:'Aceites de transmisión',image:'aceites_transmision.png',description:'Fluidos para cajas manuales y automáticas según la aplicación del vehículo.'},
-  {name:'Iluminación',image:'iluminacion.png',description:'Consulta focos y opciones de iluminación compatibles con tu auto.'}
+  {name:'Iluminación',image:'iluminacion-bosch-oficial.jpg',description:'Consulta focos y opciones de iluminación compatibles con tu auto.'}
 ];
 
-function whatsappUrl(message) {
-  return `https://wa.me/593963014177?text=${encodeURIComponent(message)}`;
+function whatsappUrl(message,business='lsmotors') {
+  const phone=business==='govals'?'593989565619':'593963014177';
+  return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
 
 const selector = document.getElementById('planes-selector');
@@ -121,6 +123,13 @@ products.forEach((product,index)=>{
   link.rel = 'noopener';
   link.setAttribute('aria-label',`Consultar ${product.name} por WhatsApp`);
   article.append(image,heading,text,link);
+  if(product.featured){
+    article.classList.add('product-card-featured');
+    const badge=document.createElement('span');
+    badge.className='product-badge';
+    badge.textContent='Ahora en LS MOTORS';
+    article.insertBefore(badge,heading);
+  }
   productGrid.append(article);
 });
 document.getElementById('ver-productos').addEventListener('click',event=>{
@@ -155,7 +164,7 @@ document.addEventListener('keydown',event=>{
 document.addEventListener('click',event=>{
   if(!event.target.closest('.header'))closeMenu();
 });
-window.matchMedia('(min-width: 761px)').addEventListener('change',event=>{if(event.matches)closeMenu();});
+window.matchMedia('(min-width: 1001px)').addEventListener('change',event=>{if(event.matches)closeMenu();});
 
 if('IntersectionObserver' in window){
   const navLinks = Array.from(navigation.querySelectorAll('a:not(.button)'));
@@ -194,8 +203,9 @@ appointmentForm.addEventListener('submit',event=>{
   });
   if(!appointmentForm.reportValidity())return;
   const data = new FormData(appointmentForm);
+  const forGovals = String(data.get('servicio')).startsWith('GOVALS FILMS:');
   const message = [
-    'Hola, quiero solicitar una cita en LS MOTORS.',
+    forGovals?'Hola, quiero solicitar un servicio de GOVALS FILMS.':'Hola, quiero solicitar una cita en LS MOTORS.',
     '',
     `Nombre: ${String(data.get('nombre')).trim()}`,
     `Vehículo: ${String(data.get('vehiculo')).trim()}`,
@@ -210,7 +220,8 @@ appointmentForm.addEventListener('submit',event=>{
   message.push('','Quedo pendiente de confirmar disponibilidad, fecha y horario con un asesor.');
   const text = message.join('\n');
   document.getElementById('solicitud-texto').textContent=text;
-  document.getElementById('solicitud-whatsapp').href=whatsappUrl(text);
+  document.getElementById('solicitud-whatsapp').href=whatsappUrl(text,forGovals?'govals':'lsmotors');
+  document.getElementById('solicitud-destino').textContent=forGovals?'Tu consulta se abrirá con GOVALS FILMS: 098 956 5619.':'Tu consulta se abrirá con LS MOTORS: 096 301 4177.';
   const preview = document.getElementById('solicitud-preview');
   preview.hidden=false;
   preview.focus({preventScroll:true});
