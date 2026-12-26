@@ -436,4 +436,14 @@ svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-wi
 }
 @media(max-width:760px){.form-grid input,.form-grid select,.form-grid textarea{font-size:16px}.hero .eyebrow{font-size:9px;letter-spacing:1.1px}.hero-discover>span:last-child{font-size:10px}.hero-discover{width:210px}.hero-inner{padding-bottom:215px}.hero-description{max-width:335px}}
 @media(max-width:380px){.hero .eyebrow{font-size:8px;letter-spacing:.6px}.hero h1{font-size:67px}.hero-discover{width:195px}.hero-inner{min-height:710px}.hero .button{font-size:10px}.hero .button::after{display:none}}
+/* Logotipos completos procedentes de los archivos del negocio. */
+.brand img.brand-logo-original{width:240px;height:80px;object-fit:contain;filter:none;mix-blend-mode:normal}
+.header .nav-inner{min-height:88px}
+.govals-brand{display:block}
+.govals-brand img.govals-logo-original{display:block;width:330px;height:auto;max-width:100%;object-fit:contain}
+.govals-brand>p{margin:16px 0 0;text-align:center;font-size:9px;letter-spacing:1.8px;color:#a6afa7;line-height:1.5}
+.govals-heading{align-items:center}
+@media(max-width:1150px){.brand img.brand-logo-original{width:210px;height:76px}.navigation{gap:16px}}
+@media(max-width:760px){.brand img.brand-logo-original{width:200px;height:68px}.header .nav-inner{min-height:76px}.govals-brand{width:min(310px,100%)}.govals-brand>p{font-size:8px;letter-spacing:1.2px}.govals-heading{align-items:flex-start}.govals-brand img.govals-logo-original{width:310px}}
+@media(max-width:380px){.brand img.brand-logo-original{width:190px;height:64px}.header .nav-inner{min-height:72px}.govals-brand>p{font-size:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
