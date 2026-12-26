@@ -9,11 +9,14 @@
   <link rel="icon" href="img/logo_shield.png" type="image/png">
   <link rel="preload" href="fonts/barlow-condensed-600.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="fonts/manrope-400.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=20261226-4">
-  <script src="js/app.js?v=20261226-4" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261226-5">
+  <link rel="stylesheet" href="css/details.css?v=20261226-5">
+  <script src="js/app.js?v=20261226-5" defer></script>
+  <script src="js/details.js?v=20261226-5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <div class="reading-progress" aria-hidden="true"></div>
   <div class="topbar">
     <div class="container topbar-inner">
       <span>QUITO, ECUADOR <span class="topbar-divider">/</span> Av. Eloy Alfaro y de los Nogales</span>
@@ -142,6 +145,7 @@
   </main>
 
   <footer class="footer"><div class="container footer-main"><a class="brand brand-light" href="#inicio" aria-label="LS MOTORS, volver al inicio"><img class="brand-logo-original" src="img/lsmotors-logo-original.svg" alt="LS MOTORS · Tecniservicio automotriz" width="6000" height="1800"></a><p>Más cuidado para tu auto.<br>Más confianza para tu camino.</p><a href="#citas">Agenda tu próxima visita</a></div><div class="container footer-bottom"><p>© <span id="anio-actual">2026</span> LS MOTORS. Todos los derechos reservados.</p><p>Servicios y productos sujetos a disponibilidad y revisión del vehículo. <a href="fuentes-imagenes.html">Fuentes de imágenes</a></p></div></footer>
+  <button class="back-to-top" type="button" id="volver-arriba" aria-label="Volver al inicio" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l7-7 7 7M12 4v16"/></svg></button>
   <a class="floating-whatsapp" href="https://wa.me/593963014177?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20LS%20MOTORS." aria-label="Escribir a LS MOTORS por WhatsApp" target="_blank" rel="noopener"><img src="img/whatsapp-icon.png" alt="" width="30" height="30"><span>LS MOTORS</span></a>
 
   <dialog class="compare-dialog" id="comparacion" aria-labelledby="comparacion-titulo"><div class="dialog-heading"><div><p class="eyebrow">ENCUENTRA TU COMBO</p><h2 id="comparacion-titulo">Compara lo que incluyen</h2></div><button type="button" class="dialog-close" id="cerrar-comparacion" aria-label="Cerrar comparación">×</button></div><p class="small-note">Desliza la tabla horizontalmente para ver todos los combos. Los precios desde corresponden a efectivo y transferencia.</p><div class="comparison-scroll" tabindex="0" role="region" aria-label="Tabla de comparación de los seis combos"><table id="comparacion-tabla"></table></div></dialog>
