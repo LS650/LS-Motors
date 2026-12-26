@@ -11,12 +11,12 @@ const commonServices = [
   'Rotación de neumáticos'
 ];
 const engineServices = ['ABC de motor', 'Limpieza de inyectores', 'Cambio de microfiltros'];
-const fluidServices = ['Cambio de bujías', 'Cambio de líquido refrigerante', 'Cambio de líquido de frenos', 'Cambio de aceite de caja manual'];
+const fluidServices = ['Reemplazo de bujías', 'Cambio de líquido refrigerante', 'Cambio de líquido de frenos', 'Cambio de aceite de caja manual'];
 const plans = [
   {id:'essential',name:'LS Essential',category:'Esencial',price:'99.99',description:'Mantenimiento esencial para el motor, los frenos y los puntos básicos de seguridad de tu auto.',services:[...commonServices,'Limpieza de cuerpo de aceleración']},
   {id:'plus',name:'LS Plus Frenos',category:'Frenos',price:'149.99',description:'Mantenimiento preventivo con atención adicional a los discos y las pastillas delanteras.',services:[...commonServices,'Limpieza de cuerpo de aceleración','Rectificado de discos delanteros','Cambio de pastillas delanteras']},
   {id:'pro',name:'LS Pro Motor & Frenos',category:'Motor',price:'139.99',description:'Un combo enfocado en el mantenimiento del motor, la inyección y el sistema de frenos.',services:[...commonServices,...engineServices]},
-  {id:'performance',name:'LS Performance',category:'Motor y frenos',price:'199.99',description:'Mantenimiento de motor e inyección con servicio adicional en los frenos delanteros.',services:[...commonServices,...engineServices,'Rectificado de discos delanteros','Cambio de pastillas delanteras']},
+  {id:'performance',name:'LS Performance',category:'Motor y frenos',price:'199.99',description:'Mantenimiento de motor e inyección, reemplazo de bujías y servicio adicional en los frenos delanteros.',services:[...commonServices,...engineServices,'Reemplazo de bujías','Rectificado de discos delanteros','Cambio de pastillas delanteras']},
   {id:'premium',name:'LS Premium Integral',category:'Integral',price:'264.99',description:'Cuidado de motor y frenos con cambio de bujías y fluidos, incluida la caja manual.',services:[...commonServices,...engineServices,...fluidServices]},
   {id:'elite',name:'LS Elite Full Service',category:'Integral',price:'314.99',description:'El combo más completo de LS MOTORS: motor, frenos, fluidos y limpieza del sistema catalítico.',services:[...commonServices,...engineServices,...fluidServices,'Limpieza y descarbonización catalítica']}
 ];
