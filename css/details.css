@@ -129,8 +129,83 @@
   .back-to-top{left:16px;bottom:18px}
   .govals-feature::before{top:auto;bottom:16px}
 }
+/* Pictogramas de servicios: una misma familia, con acentos por marca. */
+.icon-library{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.service-icon,.govals-service-icon{--icon-tone:var(--red);--icon-surface:#e52b3508;--icon-border:#e52b3525;--icon-ground:#fff;position:relative;display:grid;place-items:center;width:76px;height:76px;margin:0 0 27px;color:var(--icon-tone);border:1px solid var(--icon-border);border-radius:16px 16px 16px 5px;background:linear-gradient(145deg,var(--icon-surface),transparent);box-shadow:inset 0 1px 0 #ffffffb0,0 7px 16px #13161704;transition:transform .4s var(--ease-detail),background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.service-icon::before,.govals-service-icon::before{content:'';position:absolute;inset:7px 7px auto auto;width:10px;height:10px;border-top:1px solid var(--icon-tone);border-right:1px solid var(--icon-tone);opacity:.35;border-radius:0 4px 0 0}
+.service-icon::after,.govals-service-icon::after{content:'';position:absolute;right:9px;bottom:-4px;width:7px;height:7px;border-radius:50%;background:var(--icon-tone);box-shadow:0 0 0 4px var(--icon-ground);transition:transform .3s var(--ease-detail)}
+.service-icon svg,.govals-service-icon svg{width:43px;height:43px;stroke-width:1.65;fill:none;transition:transform .4s var(--ease-detail)}
+.service-card-dark .service-icon{--icon-tone:#fff;--icon-surface:#ffffff16;--icon-border:#ffffff45;--icon-ground:var(--red);box-shadow:inset 0 1px 0 #ffffff15,0 7px 18px #89020c0d}
+.service-tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:auto 0 26px}
+.service-card>.text-link{margin-top:0}
+.service-tags li{padding:4px 8px;border:1px solid #dfe3dc;border-radius:3px;background:#fafbf8;color:#707b70;font-size:10px;font-weight:600;line-height:1.5;letter-spacing:.1px}
+.service-card-dark .service-tags li{background:#ffffff0a;border-color:#ffffff45;color:#fff}
+.service-card:focus-within .service-icon{border-color:#e52b3570;box-shadow:inset 0 1px 0 #fff,0 9px 25px #e52b3510}
+.service-card-dark:focus-within .service-icon{border-color:#fff;box-shadow:0 8px 25px #89020c16}
+.govals-service-icon{--icon-tone:var(--gold);--icon-surface:#d9b56513;--icon-border:#d9b56540;--icon-ground:#111716;width:66px;height:66px;border-radius:13px 13px 13px 4px;box-shadow:inset 0 1px 0 #ffffff0b,0 7px 18px #00000012}
+.govals-service-icon svg{width:36px;height:36px;stroke-width:1.6}
+.govals-services article{padding-top:31px}
+.govals-services article::before{position:absolute;top:34px;right:19px;display:grid;place-items:center;width:27px;height:27px;border:1px solid #d9b56535;border-radius:50%;margin:0;font-family:var(--display);font-size:15px;line-height:1;letter-spacing:0;color:#bbaa82}
+.govals-services article:last-child::before{right:0}
+.govals-services article:focus-within .govals-service-icon{border-color:var(--gold);box-shadow:0 9px 25px #d9b5650d}
+.process-grid article{position:relative}
+.process-symbol{position:absolute;top:16px;right:0;width:36px;height:36px;margin:0;padding:7px;display:grid;place-items:center;border:1px solid #b5c1ad;border-radius:10px;background:#ffffff45;color:#667b5b}
+.process-symbol svg{width:22px;height:22px;stroke-width:1.7}
+.about-principles>div>span{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;border:1px solid #e52b3520;border-radius:9px;background:#e52b3505}
+.about-principles>div>span svg{width:19px;height:19px;stroke-width:1.7}
+.appointment-location>span{display:block;flex:0 0 27px;width:27px;height:27px}
+.appointment-location>span svg{stroke-width:1.6}
+.location-pin{width:43px;height:43px;padding:8px;border:1px solid #a8b89b;border-radius:12px;background:#ffffff35}
+.location-pin svg{stroke-width:1.7}
+.contact-social a{display:inline-flex;align-items:center;gap:7px}
+.contact-social a svg{width:15px;height:15px;flex-shrink:0;stroke-width:1.7;color:#6d7b64}
+@media(hover:hover) and (pointer:fine){
+  .service-card:hover .service-icon,.govals-services article:hover .govals-service-icon{transform:translateY(-3px);border-color:var(--icon-tone);box-shadow:inset 0 1px 0 #ffffff30,0 10px 24px #13161709}
+  .service-card:hover .service-icon svg,.govals-services article:hover .govals-service-icon svg{transform:translateY(-1px) rotate(-4deg) scale(1.035)}
+  .service-card:hover .service-icon::after,.govals-services article:hover .govals-service-icon::after{transform:scale(1.3)}
+  .govals-services article:hover::before{color:var(--gold);border-color:#d9b56575}
+}
+@media(max-width:1000px){
+  .service-icon{width:68px;height:68px}.service-icon svg{width:39px;height:39px}
+  .govals-services article:nth-child(3)::before{right:22px}
+  .govals-services article:last-child::before{right:22px}
+}
+@media(max-width:760px){
+  .service-icon{width:62px;height:62px;margin-bottom:25px;border-radius:13px 13px 13px 4px}.service-icon svg{width:36px;height:36px}
+  .service-card::before{width:27px;height:27px;font-size:15px}
+  .service-tags{gap:5px;margin-bottom:24px}.service-tags li{font-size:9px;padding:4px 6px}
+  .govals-service-icon{width:58px;height:58px;margin-bottom:24px}.govals-service-icon svg{width:33px;height:33px}
+  .govals-services article:nth-child(n)::before{top:28px;right:17px;width:25px;height:25px;font-size:14px}
+  .govals-services article:nth-child(even)::before{right:0}
+  .process-symbol{width:34px;height:34px;padding:6px}
+}
+@media(max-width:380px){
+  .service-icon{width:70px;height:70px}.service-icon svg{width:40px;height:40px}.service-tags li{font-size:10px;padding:4px 8px}
+  .govals-service-icon{width:54px;height:54px}.govals-service-icon svg{width:31px;height:31px}
+  .govals-services article:nth-child(n)::before{width:23px;height:23px;font-size:13px}
+}
+@media(max-width:600px){
+  .service-grid{grid-template-columns:1fr}
+  .service-card{display:grid;grid-template-columns:66px minmax(0,1fr);column-gap:18px;row-gap:20px;padding:26px}
+  .service-icon{grid-column:1;grid-row:1;width:66px;height:66px;align-self:center;margin:0}
+  .service-icon svg{width:38px;height:38px}
+  .service-card h3{grid-column:2;grid-row:1;align-self:center;font-size:31px;line-height:1.04;margin:0}
+  .service-card>p{grid-column:1/-1;margin:0;max-width:none;font-size:14px;line-height:1.85}
+  .service-tags{grid-column:1/-1;margin:0;gap:6px}
+  .service-tags li{font-size:10px;padding:4px 8px}
+  .service-card>.text-link{grid-column:1/-1;justify-self:start;font-size:13px;margin:0;padding-right:32px}
+  .service-card::before{top:auto;bottom:26px;right:24px;width:25px;height:25px;font-size:14px}
+}
+@media(max-width:380px){
+  .service-card{grid-template-columns:54px minmax(0,1fr);gap:18px 16px;padding:24px}
+  .service-icon{width:54px;height:54px}.service-icon svg{width:32px;height:32px}
+  .service-card h3{font-size:28px}
+  .service-card>.text-link{font-size:12px;padding-right:30px}
+  .service-card::before{bottom:24px;right:22px;width:23px;height:23px;font-size:13px}
+}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .button:hover,.button:active,.button:focus-visible,.service-card:hover,.product-card:hover,.hero-discover:hover,.plan-option input:hover+.plan-option-content,.plan-option input:active+.plan-option-content,.floating-whatsapp:hover,.dialog-close:hover,.dialog-close:active,.back-to-top:hover,.back-to-top:active{transform:none}
   .button::after,.text-link::after,.service-icon svg,.govals-feature>img,.product-card>img,.floating-whatsapp img,.hero-discover b,.hero-bottom-inner a>b{transform:none!important}
+  .service-icon,.govals-service-icon,.govals-service-icon svg,.service-icon::after,.govals-service-icon::after{transform:none!important}
 }

@@ -1,0 +1,28 @@
+{
+  "biblioteca": "Tabler Icons",
+  "autor": "Paweł Kuna",
+  "licencia": "MIT",
+  "revision": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+  "origen": "https://github.com/tabler/tabler-icons",
+  "archivos": [
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/car-garage.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/device-desktop-analytics.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/disc.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/engine.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/car-suspension.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/droplet-cog.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/shield-lock.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/layers-intersect.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/sparkles.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/spray.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/droplets.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/message-circle.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/calendar-check.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/clipboard-check.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/car.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/map-pin.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-facebook.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-tiktok.svg",
+    "https://github.com/tabler/tabler-icons/blob/169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621/icons/outline/brand-google-maps.svg"
+  ]
+}
