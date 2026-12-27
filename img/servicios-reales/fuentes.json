@@ -1,0 +1,41 @@
+{
+  "nota": "Imágenes ilustrativas de piezas, equipos y acabados. No establecen una relación comercial con los fabricantes ni identifican necesariamente el equipo utilizado en el taller.",
+  "fuentes": [
+    {
+      "archivo": "diagnostico-bosch.webp",
+      "pagina": "https://www.boschaftermarket.com/hu/hu/berendezesek/vezerl%C5%91egyseg-diagnosztika/ecu-diagnosztikai-eszkoezoek/kts-350/",
+      "imagen": "https://www.boschaftermarket.com/xrm/media/images/equipment/ecu_diagnose/kts_350/kts_350_green_left_with_obd_72181_res_800x450.webp"
+    },
+    {
+      "archivo": "frenos-brembo.webp",
+      "pagina": "https://www.bremboparts.com/america/en/products/xtra/xtra-brake-rotors",
+      "imagen": "https://www.bremboparts.com/en/media/page/images/1920-1920-fix/7f65d22e-717b-4b21-913e-7bc588f1d469"
+    },
+    {
+      "archivo": "suspension-sachs.jpg",
+      "pagina": "https://www.sachsperformance.com/en/suspension-sachs/rear-shock-absorbers-vw-polo-mk4-317357",
+      "imagen": "https://www.sachsperformance.com/bilder/zf-sachs/sachs-shock-absorber.jpg"
+    },
+    {
+      "archivo": "motor-bmw.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:BMW_E89_Engine.jpg",
+      "autor": "Jussi Korkala (Jk-BMW)",
+      "licencia": "Dominio público, para esta resolución y forma originales; se conserva el archivo íntegro."
+    },
+    {
+      "archivo": "pulido-rupes.jpg",
+      "pagina": "https://www.rupes.com/product/lhr21iii/",
+      "imagen": "https://www.rupes.com/wp-content/uploads/2019/11/LHR21_MARKIII.jpg"
+    },
+    {
+      "archivo": "detallado-sonax.png",
+      "pagina": "https://www.sonax.cz/produkt/xtreme-detailer-na-vnitrni-a-vnejsi-plasty/",
+      "imagen": "https://www.sonax.cz/wp-content/uploads/2023/05/02552410-SONAX-XTREME-KunststoffDetailer-500ml.png"
+    },
+    {
+      "archivo": "lavado-karcher.jpg",
+      "pagina": "https://www.karcher.com/ke/home-garden/pressure-washers/k-4-11801500.html",
+      "imagen": "https://s1.kaercher-media.com/mam/11801500/mainproduct/43811/d0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+/* Fotografías de piezas y equipos para presentar los servicios. */
+.service-grid{border:0;gap:22px}
+.service-card.service-card-photo{display:flex;flex-direction:column;padding:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff}
+.service-card-photo::before{top:16px;right:16px;bottom:auto;z-index:2;width:31px;height:31px;border-color:#d9ded7;background:#ffffffed;color:#6d786c;font-size:17px;box-shadow:0 3px 12px #00000008}
+.service-media{position:relative;display:grid;place-items:center;height:208px;flex-shrink:0;padding:18px 24px;background:linear-gradient(155deg,#fff,#f4f5f0);border-bottom:1px solid #e6e8e1;overflow:hidden}
+.service-media::after{content:'';position:absolute;left:24px;bottom:15px;width:24px;height:2px;background:var(--red);opacity:.55;pointer-events:none}
+.service-media img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .7s var(--ease-detail)}
+.service-media-cover{padding:0;background:#111716}
+.service-media-cover img{object-fit:cover;mix-blend-mode:normal}
+.service-media-filters img{object-position:50% 54%}
+.service-media-engine img{object-position:50% 50%}
+.service-media-cover::after{background:#fff;opacity:.8}
+.service-media-oil{background:linear-gradient(145deg,#fffcf2,#f0e9d5)}
+.service-media-oil img{height:185px;width:100%;mix-blend-mode:multiply}
+.service-content{display:flex;flex:1;flex-direction:column;padding:27px 28px 29px;min-width:0}
+.service-content h3{align-self:stretch;font-size:32px;margin:0 0 18px;line-height:1.04}
+.service-content>p{font-size:14px;line-height:1.85;max-width:none;margin:0 0 22px}
+.service-content .service-tags{margin:auto 0 24px}
+.service-content>.text-link{margin:0;align-self:flex-start;padding-right:0}
+.service-card-dark.service-card-photo{background:var(--red);border-color:var(--red)}
+.service-card-dark.service-card-photo::before{color:var(--ink);border-color:#ded9c9;background:#fffdf2}
+.service-card-dark .service-content{color:#fff}
+.service-card-dark .service-content>p{color:#ffe3e4}
+.service-card-dark .service-media{border-bottom-color:transparent}
+.about-principles>div>span.principle-number{border:0;background:none;border-radius:0;width:25px;flex-basis:25px;justify-content:start;font-family:var(--display);font-size:23px;line-height:1;color:var(--red)}
+
+/* GOVALS: una imagen grande y una lista de servicios, sin pictogramas. */
+.govals-showcase{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:55px;margin-top:48px;align-items:start}
+.govals-gallery{position:sticky;top:116px;margin:0;min-width:0}
+.govals-gallery-stage{position:relative;display:grid;place-items:center;height:385px;border:1px solid #d4c9ae;border-radius:4px;background:radial-gradient(ellipse at 50% 35%,#fff,#e8e5db);overflow:hidden}
+.govals-gallery-stage>img{width:100%;height:100%;max-height:385px;object-fit:contain;object-position:50% 50%;mix-blend-mode:multiply;padding:27px 24px 54px}
+.govals-gallery-stage>img.is-cover{padding:0;object-fit:cover;mix-blend-mode:normal}
+.gallery-caption{position:absolute;left:22px;bottom:20px;background:#111716e8;border:1px solid #d9b56550;padding:8px 12px;color:#e2c68b;font-size:9px;line-height:1.5;letter-spacing:1.5px;font-weight:600}
+.govals-gallery figcaption{padding-top:20px;display:flex;flex-direction:column;gap:9px}
+.govals-gallery figcaption strong{font-family:var(--display);font-size:31px;line-height:1.1;font-weight:600;color:#f5f4ed}
+.govals-gallery figcaption>span{font-size:11px;line-height:1.8;color:#87968a;max-width:330px}
+.govals-services.govals-service-list{display:block;margin:0;border-top:1px solid #ffffff24}
+.govals-service-list article:nth-child(n){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 22px;position:relative;padding:26px 0 27px 44px;border:0;border-bottom:1px solid #ffffff1e;min-width:0;background:transparent;transition:background .25s ease}
+.govals-service-list article:nth-child(n)::before{top:28px;left:0;right:auto;bottom:auto;width:27px;height:27px;border:0;border-radius:0;background:none;margin:0;color:#6d7d70;font-family:var(--display);font-size:22px;line-height:1;letter-spacing:0;box-shadow:none;transition:color .25s ease}
+.govals-service-list article h3{grid-column:1;grid-row:1;font-size:30px;line-height:1.05;margin:0;color:#e9eee9}
+.govals-service-list article p{grid-column:1;grid-row:2;font-size:12px;line-height:1.8;color:#9eaea2;margin:0;max-width:330px}
+.govals-service-list article .text-link{grid-column:2;grid-row:1/3;align-self:center;margin:0;font-size:10px;gap:12px;white-space:nowrap}
+.govals-service-list article.is-previewed::before{color:var(--gold)}
+.govals-service-list article.is-previewed h3{color:var(--gold)}
+.govals-service-list article.is-previewed::after{transform:scaleX(1);opacity:.7}
+.govals-service-list article::after{height:1px}
+.govals-contact{margin-top:42px}
+@media(hover:hover) and (pointer:fine){
+  .service-card-photo:hover{background:#fff}
+  .service-card-dark.service-card-photo:hover{background:var(--red)}
+  .service-card-photo:hover .service-media img{transform:scale(1.055)}
+  .service-card-photo:hover::before{color:var(--red);border-color:#e52b3540}
+  .govals-service-list article:hover h3{color:var(--gold)}
+}
+@media(max-width:1150px){
+  .service-content{padding:25px 23px}.service-content h3{font-size:30px}
+  .govals-showcase{gap:35px}.govals-gallery-stage{height:350px}.govals-gallery-stage>img{max-height:350px}
+  .govals-service-list article:nth-child(n){column-gap:15px;padding-left:36px}.govals-service-list article h3{font-size:28px}.govals-service-list article .text-link{font-size:9px;gap:9px}
+}
+@media(max-width:1000px){
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .service-media{height:215px}.service-content h3{font-size:32px}
+  .govals-showcase{gap:27px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+  .govals-gallery-stage{height:320px}.govals-gallery-stage>img{max-height:320px}
+  .govals-service-list article:nth-child(n){grid-template-columns:1fr;padding:23px 0 23px 36px;gap:11px}
+  .govals-service-list article h3{font-size:29px}.govals-service-list article p{font-size:12px}
+  .govals-service-list article .text-link{grid-column:1;grid-row:3;justify-self:start;font-size:10px;margin-top:3px}
+  .govals-service-list article:nth-child(n)::before{top:25px;font-size:20px}
+}
+@media(max-width:760px){
+  .service-content{padding:25px}.service-content>p{font-size:14px}.service-content .service-tags li{font-size:10px}
+  .service-card-photo::before{top:14px;right:14px;bottom:auto;width:28px;height:28px;font-size:16px}
+  .govals-showcase{grid-template-columns:1fr;gap:30px;margin-top:35px}
+  .govals-gallery{position:static;top:auto;max-width:none}
+  .govals-gallery-stage{height:285px}.govals-gallery-stage>img{max-height:285px;padding:22px 20px 50px}
+  .gallery-caption{left:18px;bottom:17px;font-size:8px}
+  .govals-gallery figcaption{padding-top:17px;gap:7px}.govals-gallery figcaption strong{font-size:29px}.govals-gallery figcaption>span{font-size:10px;max-width:none}
+  .govals-service-list article:nth-child(n){padding:24px 0 24px 37px;grid-template-columns:minmax(0,1fr) auto;gap:12px 15px}
+  .govals-service-list article h3{font-size:28px}.govals-service-list article p{font-size:12px}
+  .govals-service-list article .text-link{grid-column:2;grid-row:1/3;font-size:9px;align-self:center;margin:0;white-space:normal;max-width:100px;gap:8px}
+  .govals-service-list article:nth-child(n)::before{top:25px;font-size:20px}
+  .govals-contact{margin-top:30px}
+}
+@media(max-width:600px){
+  .service-grid{grid-template-columns:1fr;gap:22px}
+  .service-card.service-card-photo{display:flex;padding:0;gap:0}
+  .service-media{height:200px;padding:18px 25px}.service-media-cover{padding:0}
+  .service-media-oil img{height:178px}
+  .service-content h3{font-size:34px;margin-bottom:18px}
+  .service-content>p{font-size:14px;line-height:1.85;margin-bottom:23px}
+  .service-content .service-tags{margin:0 0 25px}
+  .service-content>.text-link{font-size:13px;align-self:flex-start;padding-right:0}
+  .govals-service-list article:nth-child(n){grid-template-columns:1fr;padding-left:35px}
+  .govals-service-list article .text-link{grid-column:1;grid-row:3;justify-self:start;font-size:11px;max-width:none;min-height:44px;margin-top:3px}
+}
+@media(max-width:380px){
+  .service-content{padding:24px}.service-content h3{font-size:32px}.service-media{height:185px}.service-media-oil img{height:165px}
+  .govals-gallery-stage{height:250px}.govals-gallery-stage>img{max-height:250px}
+  .govals-service-list article:nth-child(n){grid-template-columns:1fr;padding-left:35px}
+  .govals-service-list article .text-link{grid-column:1;grid-row:3;justify-self:start;font-size:11px;max-width:none;margin-top:3px}
+}
+@media(prefers-reduced-motion:reduce){
+  .service-media img,.service-card-photo:hover .service-media img{transform:none!important;transition:none!important}
+  .govals-gallery-stage>img{animation:none!important;transition:none!important}
+}
