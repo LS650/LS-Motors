@@ -5,9 +5,12 @@
   const title = document.getElementById('govals-preview-title');
   const caption = document.getElementById('govals-preview-caption');
   const rows = [...document.querySelectorAll('.govals-service-row')];
+  const controls = [...document.querySelectorAll('[data-gallery-index]')];
+  const position = document.getElementById('govals-preview-position');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   let request = 0;
   if (!picture || !title || !caption || !rows.length) return;
+  document.querySelector('.gallery-switcher')?.removeAttribute('hidden');
 
   function preview(row) {
     const ticket = ++request;
@@ -16,6 +19,9 @@
     next.onload = () => {
       if (ticket !== request) return;
       rows.forEach(item => item.classList.toggle('is-previewed', item === row));
+      const index = rows.indexOf(row);
+      controls.forEach(control => control.setAttribute('aria-pressed', String(Number(control.dataset.galleryIndex) === index)));
+      if (position) position.textContent = String(index + 1).padStart(2, '0');
       picture.src = row.dataset.previewImage;
       picture.alt = `${row.dataset.previewTitle}. Imagen ilustrativa del servicio.`;
       picture.classList.toggle('is-cover', row.dataset.previewFit === 'cover');
@@ -37,6 +43,12 @@
     row.addEventListener('focusin', () => preview(row));
     row.addEventListener('pointerdown', event => {
       if (event.pointerType === 'touch') preview(row);
+    });
+  });
+  controls.forEach(control => {
+    control.addEventListener('click', () => {
+      const row = rows[Number(control.dataset.galleryIndex)];
+      if (row) preview(row);
     });
   });
 })();
